@@ -1,0 +1,357 @@
+[
+  {
+    "service_id": "ext_5",
+    "service_name": "Agricultural and food processing capital investment promotion assistance",
+    "service_name_hi": "New व्यापार अनुज्ञप्ति",
+    "department": "Commerce and Industry Department",
+    "department_code": "CI",
+    "service_type": "redirect",
+    "eligibility": null,
+    "documents": [],
+    "documents_summary_en": "",
+    "documents_summary_hi": "",
+    "application_fee": null,
+    "processing_time_days": null,
+    "apply_url": "https://oneclick.cgstate.gov.in/dashboard/serviceCharter",
+    "redirect_chain": [
+      "https://oneclick.cgstate.gov.in/dashboard/serviceCharter"
+    ],
+    "redirect_depth": 0,
+    "how_to_apply": [],
+    "grievance_officer": "Director of Industries",
+    "scraped_at": "2026-06-15T09:53:10Z",
+    "status": "success"
+  },
+  {
+    "service_id": "ext_4",
+    "service_name": "Addition of qualificationto Job seeker registration",
+    "service_name_hi": "FL2A रेस्टोरेंट बार के लिए बार लाइसेंस का नया पंजीकरण/नवीनीकरण",
+    "department": "Technical Education, Skill Development and Employment  Department",
+    "department_code": "TESD",
+    "service_type": "redirect",
+    "eligibility": null,
+    "documents": [],
+    "documents_summary_en": "",
+    "documents_summary_hi": "",
+    "application_fee": null,
+    "processing_time_days": null,
+    "apply_url": "https://erojgar.cg.gov.in/",
+    "redirect_chain": [
+      "https://erojgar.cg.gov.in/"
+    ],
+    "redirect_depth": 0,
+    "how_to_apply": [],
+    "grievance_officer": "Principal ITI / Employment Officer",
+    "scraped_at": "2026-06-15T09:53:10Z",
+    "status": "success"
+  },
+  {
+    "service_id": "ext_3",
+    "service_name": "Addition of new names on leased / sold properties",
+    "service_name_hi": "(MGNREGA) के अंतर्गत अकुशल श्रमिकों को जॉब कार्ड जारी करना",
+    "department": "Housing and Environment",
+    "department_code": "HE",
+    "service_type": "redirect",
+    "eligibility": null,
+    "documents": [],
+    "documents_summary_en": "",
+    "documents_summary_hi": "",
+    "application_fee": null,
+    "processing_time_days": null,
+    "apply_url": "https://cghb.cg.nic.in/",
+    "redirect_chain": [
+      "https://cghb.cg.nic.in/"
+    ],
+    "redirect_depth": 0,
+    "how_to_apply": [],
+    "grievance_officer": "Chief Executive Officer (CEO) CGHB",
+    "scraped_at": "2026-06-15T09:53:10Z",
+    "status": "success",
+    "pre_login_text": "Title:  | Content: Beneficiary Login Beneficiaries can avail the benefits of e-services provided by Chhattisgarh Housing Board by logging below Latest Updates Sangwari(Frequently Asked Questions) Toll Free Number: 1.) 1800 121 6313 Important Links Samriddhi Online Download Hindi Font Right to Information Act Info Lokseva Rajpatra About RTI TLMS Legal Details Lok Seva Adhiniyam e-Awas e-Awas is a web based Software/Application developed for computerizing the work flow of the Chhattisgarh Housing Board and being part of e-Governance the objective is to create more transparency between the government and the public or the beneficiaries. Major activities covered under e-AWAS are: Estate ManagementWorks Management Accounts Management TLMS (Time Limit Monitoring System) Free holdLegal Details RTI (Right to Information)Lok Seva Guarantee Adhiniyam Right to Information Act An Act to provide for setting out the pratical regime of right to information for citizens to secure access to information under the control "
+  },
+  {
+    "service_id": "ext_6",
+    "service_name": "Agriculture - Application for Fertilizer License / Seed License / Pesticide License / Renewal of Seed license / Inclusion of New variety of Seeds",
+    "service_name_hi": "अटल उत्कृष्ट शिक्षा योजना",
+    "department": "Agriculture Development and Farmer Welfare and Bio-Technology Department",
+    "department_code": "ADFW",
+    "service_type": "redirect",
+    "eligibility": null,
+    "documents": [],
+    "documents_summary_en": "",
+    "documents_summary_hi": "",
+    "application_fee": null,
+    "processing_time_days": null,
+    "apply_url": "https://agriportal.cg.nic.in/Agrilicense/",
+    "redirect_chain": [
+      "https://agriportal.cg.nic.in/Agrilicense/"
+    ],
+    "redirect_depth": 0,
+    "how_to_apply": [],
+    "grievance_officer": "Director of Agriculture",
+    "scraped_at": "2026-06-15T09:53:10Z",
+    "status": "success",
+    "pre_login_text": "Title: Agri Licensing | Content: Agri Licensing Agri Licensing License Management For Seed, Pesticide, Fertiliser. Home User Registration Search Downloads Formats User Manual Feedback Login User/Applicant State/District Authority Admin Agri Licensing Welcome To The Agri Licensing Act & Rules 1. The Fertiliser(Control) Order, 1985 Sno. Name Download/View 1.1 The Fertiliser(Control) Order, 1985 Download/View 1.2 Amendment Sno. Date Download/View 1.2.1 08-05-2017 Download/View 1.2.2 21-03-2017 Download/View 1.2.3 06-02-2017 Download/View 1.2.4 23-09-2016 Download/View 1.2.5 21-06-2016 Download/View 1.2.6 21-06-2016 Download/View 1.2.7 21-04-2016 Download/View 1.2.8 24-10-2015 Download/View 1.2.9 24-10-2015 Download/View 1.2.10 24-10-2015 Download/View 1.2.11 24-10-2015 Download/View 1.2.12 24-10-2015 Download/View 1.2.13 10-10-2015 Download/View 1.2.14 10-10-2015 Download/View 1.2.15 15-06-2015 Download/View 1.2.16 16-05-2015 Download/View 1.2.17 31-01-2015 Download/View 1.2.18 23-12-2014 Download/View 1.2.19 25-11-2014 "
+  },
+  {
+    "service_id": "ext_2",
+    "service_name": "Add Class of Vehicles to an Application",
+    "service_name_hi": "(MGNREGA) अकुशल श्रमिकों को रोज़गार प्रदान करता है",
+    "department": "Transport",
+    "department_code": "TRANS",
+    "service_type": "redirect",
+    "eligibility": null,
+    "documents": [],
+    "documents_summary_en": "",
+    "documents_summary_hi": "",
+    "application_fee": null,
+    "processing_time_days": null,
+    "apply_url": "https://sarathi.parivahan.gov.in/sarathiservice/sarathiHomePublic.do?stCd=CG#",
+    "redirect_chain": [
+      "https://sarathi.parivahan.gov.in/sarathiservice/sarathiHomePublic.do?stCd=CG#",
+      "https://sarathi.parivahan.gov.in/sarathiservice/sarathiHomePublic.do?stCd=CG"
+    ],
+    "redirect_depth": 0,
+    "how_to_apply": [],
+    "grievance_officer": "Regional Transport Officer (RTO)",
+    "scraped_at": "2026-06-15T09:53:10Z",
+    "status": "success",
+    "pre_login_text": "Title: Home | Content: Home DATE: TIME: Change State Language: A- A A+ Login TRANSPORT DEPARTMENT, GOVERNMENT OF CHHATTISGARH Login Info Licence-Menu Learner Licence Application for New Learner Licence Expired Learner Licence Issue Again Application Edit (for LL only before Fee payment) Services for Duplicate LL, Address change, etc Print Learner Licence (Form3) Learner Licence Extract Print Tutorial for LL Test Online LLTest(Stall) Mock Test for LL Sample Question for LL Test Driving Licence New Driving Licence Services on DL (Renewal/Duplicate/AEDL/IDP/Others) IDP Print Licence Print Driving Licence DL Club DL Extract Print Online PSV Badge Test Display IDP Details Driving Licence Test Sheet Conductor Licence New Conductor Licence Temporary Conductor Licence Services on Conductor Licence Online Conductor Licence Test Print Conductors Licence CL Extract Print Regularize Provisional CL Driving School Licence New Driving School Licence DSL Enrollment DSL Enrollment Cancellation Services on Driving School Lice"
+  },
+  {
+    "service_id": "ext_9",
+    "service_name": "Allotment of applications related to plots / buildings after lottery",
+    "service_name_hi": "अंतरराष्ट्रीय पुरस्कार जीतने पर सब्सिडी के लिए आवेदन",
+    "department": "Housing and Environment",
+    "department_code": "HE",
+    "service_type": "redirect",
+    "eligibility": null,
+    "documents": [],
+    "documents_summary_en": "",
+    "documents_summary_hi": "",
+    "application_fee": null,
+    "processing_time_days": null,
+    "apply_url": "https://cghb.cg.nic.in/",
+    "redirect_chain": [
+      "https://cghb.cg.nic.in/"
+    ],
+    "redirect_depth": 0,
+    "how_to_apply": [],
+    "grievance_officer": "Chief Executive Officer (CEO) CGHB",
+    "scraped_at": "2026-06-15T09:53:11Z",
+    "status": "success",
+    "pre_login_text": "Title:  | Content: Beneficiary Login Beneficiaries can avail the benefits of e-services provided by Chhattisgarh Housing Board by logging below Latest Updates Sangwari(Frequently Asked Questions) Toll Free Number: 1.) 1800 121 6313 Important Links Samriddhi Online Download Hindi Font Right to Information Act Info Lokseva Rajpatra About RTI TLMS Legal Details Lok Seva Adhiniyam e-Awas e-Awas is a web based Software/Application developed for computerizing the work flow of the Chhattisgarh Housing Board and being part of e-Governance the objective is to create more transparency between the government and the public or the beneficiaries. Major activities covered under e-AWAS are: Estate ManagementWorks Management Accounts Management TLMS (Time Limit Monitoring System) Free holdLegal Details RTI (Right to Information)Lok Seva Guarantee Adhiniyam Right to Information Act An Act to provide for setting out the pratical regime of right to information for citizens to secure access to information under the control "
+  },
+  {
+    "service_id": "ext_8",
+    "service_name": "All India Tourist Permit",
+    "service_name_hi": "अंतरराष्ट्रीय ड्राइविंग परमिट (आईडीपी) हेतु",
+    "department": "Transport",
+    "department_code": "TRANS",
+    "service_type": "redirect",
+    "eligibility": null,
+    "documents": [],
+    "documents_summary_en": "",
+    "documents_summary_hi": "",
+    "application_fee": null,
+    "processing_time_days": null,
+    "apply_url": "https://parivahan.gov.in/",
+    "redirect_chain": [
+      "https://parivahan.gov.in/"
+    ],
+    "redirect_depth": 0,
+    "how_to_apply": [],
+    "grievance_officer": "Regional Transport Officer (RTO)",
+    "scraped_at": "2026-06-15T09:53:10Z",
+    "status": "success",
+    "pre_login_text": "Title: Welcome! | Parivahansewa | Content: Welcome! | Parivahansewa Home Skip to navigation Screen Reader Access A- A A+ A A हिन्दी Parivahan Front Page PopUp Update Your Mobile Number Driving license holders and registered Vehicle owners are urged to ensure that their mobile number is updated in the Vahan and Sarathi portal. This will help them in ensuring that the details are complete, accurate, and up to date. Online facility has been provided to update mobile number in the portal without visiting RTOs. Scan Or Click To Update Your Mobile Number- Vahan https://vahan.parivahan.gov.in/mobileupdate/ Sarathi https://sarathi.parivahan.gov.in/sarathiservice/mobNumUpdpub.do PARIVAHANSEWA सड़क परिवहन और राजमार्ग मंत्रालय Ministry of Road Transport Highways About Us Informational Services About Registration Change Of Address Diplomatic Vehicle Duplicate RC HP Endorsement HP Termination Issue Of Duplicate Trade Certificate No Objection Certificate Permanent Registration Reassignment Of Registration Mark Registration Display Renewal Of"
+  },
+  {
+    "service_id": "340",
+    "service_name": "Permission to Culture Programme",
+    "service_name_hi": "लीज नवीनीकरण",
+    "department": "Culture & Language",
+    "department_code": "CL",
+    "service_type": "direct_apply",
+    "eligibility": "Any resident of Chhattisgarh",
+    "documents": [
+      {
+        "group_id": 1,
+        "document_type": "Payment Form Given By Department",
+        "mandatory": true,
+        "options": [
+          "Payment Form Given By Department"
+        ],
+        "format": null,
+        "selection_rule": "ALL",
+        "min_required": 1
+      }
+    ],
+    "documents_summary_en": "Payment Form Given By Department",
+    "documents_summary_hi": "विभाग द्वारा दिया गया भुगतान प्रपत्र",
+    "application_fee": "Sewa Setu Kendra : ₹30.0, Online : ₹30.0",
+    "processing_time_days": 15,
+    "apply_url": "https://cgedistrict.cgstate.gov.in/newCitizenLogin.do",
+    "redirect_chain": [],
+    "redirect_depth": 0,
+    "how_to_apply": [
+      "Apply online via Sewa Setu portal or nearest Sewa Setu Kendra."
+    ],
+    "grievance_officer": "Director of Culture",
+    "scraped_at": "2026-06-15T09:53:10Z",
+    "status": "success"
+  },
+  {
+    "service_id": "77",
+    "service_name": "Agriculture Equipment Pump - Kisan Samridhi Yojana",
+    "service_name_hi": "अंतरराज्यीय प्रवासी कामगारों के लिए स्थापना का पंजीकरण प्रमाण पत्र",
+    "department": "Agriculture Development and Farmer Welfare and Bio-Technology Department",
+    "department_code": "ADFW",
+    "service_type": "direct_apply",
+    "eligibility": "The Agricultural Equipment Pump Service, under the Kisan Samridhi Yojana, is a government initiative designed to empower farmers by providing access to modern irrigation equipment at subsidized rates. These pumps help in drawing water from wells, ponds, canals, and rivers, thereby enabling farmers to irrigate their fields effectively and cultivate crops throughout the year.",
+    "documents": [
+      {
+        "group_id": 1,
+        "document_type": "Affidavit",
+        "mandatory": true,
+        "options": [
+          "Affidavit"
+        ],
+        "format": "Download",
+        "selection_rule": "ALL",
+        "min_required": 1
+      },
+      {
+        "group_id": 2,
+        "document_type": "Photo",
+        "mandatory": true,
+        "options": [
+          "Photo"
+        ],
+        "format": null,
+        "selection_rule": "ALL",
+        "min_required": 1
+      },
+      {
+        "group_id": 3,
+        "document_type": "Other Document 1",
+        "mandatory": false,
+        "options": [
+          "Other Document 1"
+        ],
+        "format": null,
+        "selection_rule": "OPTIONAL",
+        "min_required": 0
+      },
+      {
+        "group_id": 4,
+        "document_type": "Quotation Of Mining Agency",
+        "mandatory": true,
+        "options": [
+          "Quotation Of Mining Agency"
+        ],
+        "format": null,
+        "selection_rule": "ALL",
+        "min_required": 1
+      },
+      {
+        "group_id": 5,
+        "document_type": "Electricity Availability Certificate",
+        "mandatory": true,
+        "options": [
+          "Electricity Availability Certificate"
+        ],
+        "format": null,
+        "selection_rule": "ALL",
+        "min_required": 1
+      },
+      {
+        "group_id": 6,
+        "document_type": "Recommendation Of Gram Panchayat",
+        "mandatory": true,
+        "options": [
+          "Recommendation Of Gram Panchayat"
+        ],
+        "format": "Download",
+        "selection_rule": "ALL",
+        "min_required": 1
+      },
+      {
+        "group_id": 7,
+        "document_type": "Format Of Application With Signature Of The Applicant",
+        "mandatory": true,
+        "options": [
+          "Format Of Application With Signature Of The Applicant"
+        ],
+        "format": null,
+        "selection_rule": "ALL",
+        "min_required": 1
+      },
+      {
+        "group_id": 8,
+        "document_type": "Map / B-1 / Khasra Panchshala",
+        "mandatory": true,
+        "options": [
+          "Map / B-1 / Khasra Panchshala"
+        ],
+        "format": null,
+        "selection_rule": "ALL",
+        "min_required": 1
+      }
+    ],
+    "documents_summary_en": "Affidavit + Photo + (Optional) Other Document 1 + Quotation Of Mining Agency + Electricity Availability Certificate + Recommendation Of Gram Panchayat + Format Of Application With Signature Of The Applicant + Map / B-1 / Khasra Panchshala",
+    "documents_summary_hi": "शपथ पत्र + फ़ोटो + (वैकल्पिक) अन्य दस्तावेज़ १ + खनन कार्यकर्ता एजेंसी का उद्धरण + विद्युत उपलब्धता प्रमाण पत्र + ग्राम पंचायत की अनुशंसा + आवेदक के हस्ताक्षर सहित आवेदन का प्रारूप + नक्शा / बी-1 / खसरा पांचशाला",
+    "application_fee": "Sewa Setu Kendra : ₹30.0, Online : ₹30.0",
+    "processing_time_days": 10,
+    "apply_url": "https://cgedistrict.cgstate.gov.in/newCitizenLogin.do",
+    "redirect_chain": [],
+    "redirect_depth": 0,
+    "how_to_apply": [
+      "Applicants can access this service by registering with their valid credentials, filling out the required application form, and uploading the necessary documents, such as their Aadhaar card, land records, and identity proof. The application process is simple, user-friendly, and can be completed without visiting government offices, thereby saving both time and effort. Once submitted, the application is processed by the competent agriculture authority and is generally disposed of within 10 working days, subject to verification of records and compliance. Upon approval, the applicant will be notified through SMS and can download the digitally signed Agriculture Equipment Pump - Kisan Samridhi Yojana directly from the portal."
+    ],
+    "grievance_officer": "Director of Agriculture",
+    "scraped_at": "2026-06-15T09:53:10Z",
+    "status": "success"
+  },
+  {
+    "service_id": "16",
+    "service_name": "Application for Case listing  (Revenue Court)",
+    "service_name_hi": "अंतिम किस्त जमा करने के बाद स्वामित्व पत्र जारी करना",
+    "department": "Revenue and disaster management Department",
+    "department_code": "REV",
+    "service_type": "direct_apply",
+    "eligibility": "Eligible applicants include parties to a revenue case, advocates, or authorized representatives. Applications can be submitted online via the Sewa Setu Portal or offline at the relevant Tehsil or Revenue Court office. The applicant must complete the application form and submit necessary details, including case number, parties involved, and supporting documents.",
+    "documents": [
+      {
+        "group_id": 1,
+        "document_type": "Residential Proof",
+        "mandatory": true,
+        "options": [
+          "Domicile Certificate",
+          "Ration Card",
+          "Electricity Bill",
+          "Land And House Document",
+          "Certificate From Ward Member, Local Mla/Mp",
+          "Other Documents"
+        ],
+        "format": null,
+        "selection_rule": "ANY_ONE",
+        "min_required": 1
+      }
+    ],
+    "documents_summary_en": "Any one of: Domicile Certificate / Ration Card / Electricity Bill / Land And House Document / Certificate From Ward Member, Local Mla/Mp / Other Documents",
+    "documents_summary_hi": "निम्न में से कोई एक: मूल निवासी प्रमाण पत्र / राशन कार्ड / बिजली का बिल / घर या भूमि का दस्तावेज़ / वार्ड सदस्य, स्थानीय विधायक / सांसद से प्रमाण पत्र / अन्य",
+    "application_fee": "Sewa Setu Kendra : ₹30.0, Online : ₹30.0",
+    "processing_time_days": 7,
+    "apply_url": "https://cgedistrict.cgstate.gov.in/newCitizenLogin.do",
+    "redirect_chain": [],
+    "redirect_depth": 0,
+    "how_to_apply": [
+      "In Chhattisgarh, citizens can apply for case listing in Revenue Courts through the Sewa Setu Portal. This service allows parties, their legal representatives, or authorized agents to request the inclusion of revenue-related cases in the court’s hearing schedule, ensuring transparency and timely processing.",
+      "Upon submission, an Application Reference Number (ARN) is generated to track the application status. The concerned authority verifies the documents and schedules the case within the prescribed time frame, usually within 7 working days. Applicants are notified via SMS or email once the case is listed, facilitating proper record management and ensuring timely hearings."
+    ],
+    "grievance_officer": "Tehsildar / Sub-Divisional Officer (SDO)",
+    "scraped_at": "2026-06-15T09:53:11Z",
+    "status": "success"
+  }
+]
